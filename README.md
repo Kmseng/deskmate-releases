@@ -6,7 +6,7 @@ Windows のデスクトップに置く、ローカル AI の相棒です。キ�
 
 ## 入れ方
 
-1. [Releases](https://github.com/Kmseng/deskmate/releases/latest) から `Deskmate_<版>_x64-setup.exe` を取ります
+1. [Releases](https://github.com/Kmseng/deskmate-releases/releases/latest) から `Deskmate_<版>_x64-setup.exe` を取ります
 2. 開いて、使用許諾に同意して入れます（管理者は要りません）。署名していないので、「Windows によって PC が保護されました」と出たら「詳細情報」→「実行」を押します
 3. 初めて起動すると設定が開きます。AI の受け口（URL とモデル）を登録してください
 
